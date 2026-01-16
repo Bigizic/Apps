@@ -1,0 +1,293 @@
+.app {
+  min-height: 100vh;
+  background: #0b0d12;
+  color: #e6e8ee;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px 0;
+  flex-wrap: wrap;
+}
+
+.header h1 {
+  font-size: 2.4rem;
+  margin: 6px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #7cc4ff;
+  margin: 0 0 4px;
+}
+
+.subhead {
+  color: #a4adbd;
+  max-width: 420px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+  padding: 24px 28px 40px;
+}
+
+.panel {
+  background: #111520;
+  border: 1px solid #1c2333;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 10px 30px rgba(2, 5, 12, 0.5);
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #c8d2e2;
+}
+
+input,
+select {
+  background: #0f131d;
+  border: 1px solid #1e2535;
+  color: #e6e8ee;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+input[type='range'] {
+  padding: 0;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: linear-gradient(135deg, #59a7ff, #7ef0ff);
+  color: #0b0d12;
+  box-shadow: 0 8px 18px rgba(78, 140, 255, 0.25);
+}
+
+.ghost {
+  background: #1a2130;
+  color: #e6e8ee;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.inline-form {
+  display: grid;
+  gap: 8px;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #98a1b2;
+}
+
+.results {
+  display: grid;
+  gap: 6px;
+}
+
+.results button {
+  background: #161b28;
+  color: #e6e8ee;
+  text-align: left;
+}
+
+.stops {
+  display: grid;
+  gap: 10px;
+}
+
+.stop-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f131d;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.stop-name {
+  margin: 0;
+  font-weight: 600;
+}
+
+.stop-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.preview {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.preview-frame {
+  width: min(420px, 90vw);
+  aspect-ratio: 9 / 16;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #1c2333;
+  box-shadow: 0 16px 40px rgba(2, 5, 12, 0.55);
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+  filter: invert(0.92) hue-rotate(180deg) saturate(0.7) contrast(0.9);
+}
+
+.preview-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  pointer-events: none;
+  z-index: 400;
+}
+
+.journey-title {
+  background: rgba(7, 10, 16, 0.72);
+  border: 1px solid #20283a;
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.journey-title span {
+  color: #7ef0ff;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.journey-title p {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+  color: #d5deeb;
+}
+
+.city-cards {
+  display: grid;
+  gap: 8px;
+}
+
+.city-card {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 10px;
+  align-items: center;
+  background: rgba(8, 11, 18, 0.75);
+  border: 1px solid #1e2636;
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+
+.city-card p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.city-thumb {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+}
+
+.route-line {
+  stroke: #7cc4ff;
+  stroke-width: 3;
+  stroke-dasharray: 8 12;
+  animation: dash 6s linear infinite;
+}
+
+.route-line.active {
+  stroke: #f9ff8a;
+}
+
+.stop-icon span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  background: #7cc4ff;
+  border-radius: 999px;
+  border: 2px solid #0b0d12;
+  box-shadow: 0 0 12px rgba(124, 196, 255, 0.6);
+}
+
+.stop-icon.active span {
+  width: 12px;
+  height: 12px;
+  background: #f9ff8a;
+  border-color: #121724;
+}
+
+.plane-icon {
+  font-size: 20px;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (max-width: 920px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+

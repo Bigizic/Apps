@@ -1,0 +1,275 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #161b3a 0%, #0a0d18 45%, #07090f 100%);
+  color: #f3f6ff;
+  min-height: 100vh;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) 1fr;
+  min-height: 100vh;
+}
+
+.app--light {
+  background: linear-gradient(135deg, #f8fbff, #e6eefc);
+  color: #0d1222;
+}
+
+.sidebar {
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  backdrop-filter: blur(18px);
+}
+
+.map-area {
+  position: relative;
+  min-height: 100vh;
+}
+
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.mapbox-container {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px 0 0 24px;
+  overflow: hidden;
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(4, 7, 15, 0.75);
+  color: #f2f5ff;
+  font-size: 1rem;
+  text-align: center;
+  padding: 24px;
+  z-index: 3;
+}
+
+.geocoder-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+  width: min(340px, 90%);
+}
+
+.map-popup {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  color: #0d1222;
+}
+
+.map-popup img {
+  width: 160px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 6px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.app--light .glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(141, 160, 202, 0.4);
+  color: #0d1222;
+}
+
+.hero-card h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.hero-card p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+input {
+  width: 100%;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(10, 15, 30, 0.6);
+  color: inherit;
+  outline: none;
+}
+
+.app--light input {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(130, 146, 187, 0.4);
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.row-space {
+  justify-content: space-between;
+}
+
+.pill {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, #4f7cff, #7b5cff);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pill.ghost {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.app--light .pill.ghost {
+  border-color: rgba(62, 87, 140, 0.3);
+}
+
+.chip {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.timeline {
+  display: grid;
+  gap: 12px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.timeline-item {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  background: rgba(13, 18, 34, 0.5);
+  cursor: pointer;
+}
+
+.timeline-item.active {
+  border-color: rgba(126, 162, 255, 0.6);
+  box-shadow: 0 0 0 1px rgba(126, 162, 255, 0.3);
+}
+
+.app--light .timeline-item {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.icon-button {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  border-radius: 8px;
+  padding: 4px 6px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.icon-button.danger {
+  color: #ff7d7d;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 10px;
+}
+
+.photo-grid img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.suggestion-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.audio-preview {
+  width: 100%;
+}
+
+.airplane-marker {
+  width: 28px;
+  height: 28px;
+  background-size: cover;
+  transform: translate(-14px, -14px);
+}
+
+.empty {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.video-vertical {
+  max-width: 360px;
+  max-height: 640px;
+  transform: scale(0.35);
+  transform-origin: top left;
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 960px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+  .mapbox-container {
+    border-radius: 0;
+  }
+  .sidebar {
+    order: 2;
+  }
+  .map-area {
+    min-height: 60vh;
+  }
+}
