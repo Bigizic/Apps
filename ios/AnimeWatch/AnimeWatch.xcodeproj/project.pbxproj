@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		D782FAF12F19DC940008D5C9 /* AnimeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D782FB102F19E19E0008D5C9 /* AnimeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D782FAF32F19DC940008D5C9 /* AnimeWatch */ = {
+		D782FB122F19E19E0008D5C9 /* AnimeWatch */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AnimeWatch;
 			sourceTree = "<group>";
@@ -19,7 +19,7 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		D782FAEE2F19DC940008D5C9 /* Frameworks */ = {
+		D782FB0D2F19E19E0008D5C9 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,18 +29,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		D782FAE82F19DC940008D5C9 = {
+		D782FB072F19E19E0008D5C9 = {
 			isa = PBXGroup;
 			children = (
-				D782FAF32F19DC940008D5C9 /* AnimeWatch */,
-				D782FAF22F19DC940008D5C9 /* Products */,
+				D782FB122F19E19E0008D5C9 /* AnimeWatch */,
+				D782FB112F19E19E0008D5C9 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		D782FAF22F19DC940008D5C9 /* Products */ = {
+		D782FB112F19E19E0008D5C9 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D782FAF12F19DC940008D5C9 /* AnimeWatch.app */,
+				D782FB102F19E19E0008D5C9 /* AnimeWatch.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,64 +48,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D782FAF02F19DC940008D5C9 /* AnimeWatch */ = {
+		D782FB0F2F19E19E0008D5C9 /* AnimeWatch */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D782FAFC2F19DC950008D5C9 /* Build configuration list for PBXNativeTarget "AnimeWatch" */;
+			buildConfigurationList = D782FB1B2F19E19F0008D5C9 /* Build configuration list for PBXNativeTarget "AnimeWatch" */;
 			buildPhases = (
-				D782FAED2F19DC940008D5C9 /* Sources */,
-				D782FAEE2F19DC940008D5C9 /* Frameworks */,
-				D782FAEF2F19DC940008D5C9 /* Resources */,
+				D782FB0C2F19E19E0008D5C9 /* Sources */,
+				D782FB0D2F19E19E0008D5C9 /* Frameworks */,
+				D782FB0E2F19E19E0008D5C9 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				D782FAF32F19DC940008D5C9 /* AnimeWatch */,
+				D782FB122F19E19E0008D5C9 /* AnimeWatch */,
 			);
 			name = AnimeWatch;
 			packageProductDependencies = (
 			);
 			productName = AnimeWatch;
-			productReference = D782FAF12F19DC940008D5C9 /* AnimeWatch.app */;
+			productReference = D782FB102F19E19E0008D5C9 /* AnimeWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		D782FAE92F19DC940008D5C9 /* Project object */ = {
+		D782FB082F19E19E0008D5C9 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
-					D782FAF02F19DC940008D5C9 = {
+					D782FB0F2F19E19E0008D5C9 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
-			buildConfigurationList = D782FAEC2F19DC940008D5C9 /* Build configuration list for PBXProject "AnimeWatch" */;
+			buildConfigurationList = D782FB0B2F19E19E0008D5C9 /* Build configuration list for PBXProject "AnimeWatch" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = D782FAE82F19DC940008D5C9;
+			mainGroup = D782FB072F19E19E0008D5C9;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = D782FAF22F19DC940008D5C9 /* Products */;
+			productRefGroup = D782FB112F19E19E0008D5C9 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D782FAF02F19DC940008D5C9 /* AnimeWatch */,
+				D782FB0F2F19E19E0008D5C9 /* AnimeWatch */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		D782FAEF2F19DC940008D5C9 /* Resources */ = {
+		D782FB0E2F19E19E0008D5C9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +115,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		D782FAED2F19DC940008D5C9 /* Sources */ = {
+		D782FB0C2F19E19E0008D5C9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -125,7 +125,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		D782FAFA2F19DC950008D5C9 /* Debug */ = {
+		D782FB192F19E19F0008D5C9 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -189,7 +189,7 @@
 			};
 			name = Debug;
 		};
-		D782FAFB2F19DC950008D5C9 /* Release */ = {
+		D782FB1A2F19E19F0008D5C9 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -246,7 +246,7 @@
 			};
 			name = Release;
 		};
-		D782FAFD2F19DC950008D5C9 /* Debug */ = {
+		D782FB1C2F19E19F0008D5C9 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -278,7 +278,7 @@
 			};
 			name = Debug;
 		};
-		D782FAFE2F19DC950008D5C9 /* Release */ = {
+		D782FB1D2F19E19F0008D5C9 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -313,25 +313,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D782FAEC2F19DC940008D5C9 /* Build configuration list for PBXProject "AnimeWatch" */ = {
+		D782FB0B2F19E19E0008D5C9 /* Build configuration list for PBXProject "AnimeWatch" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D782FAFA2F19DC950008D5C9 /* Debug */,
-				D782FAFB2F19DC950008D5C9 /* Release */,
+				D782FB192F19E19F0008D5C9 /* Debug */,
+				D782FB1A2F19E19F0008D5C9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D782FAFC2F19DC950008D5C9 /* Build configuration list for PBXNativeTarget "AnimeWatch" */ = {
+		D782FB1B2F19E19F0008D5C9 /* Build configuration list for PBXNativeTarget "AnimeWatch" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D782FAFD2F19DC950008D5C9 /* Debug */,
-				D782FAFE2F19DC950008D5C9 /* Release */,
+				D782FB1C2F19E19F0008D5C9 /* Debug */,
+				D782FB1D2F19E19F0008D5C9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = D782FAE92F19DC940008D5C9 /* Project object */;
+	rootObject = D782FB082F19E19E0008D5C9 /* Project object */;
 }
